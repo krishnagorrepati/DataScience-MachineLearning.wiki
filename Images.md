@@ -1,0 +1,1 @@
+![Images](C:\Users\vegorrep\AppData\Roaming\Typora\typora-user-images)
